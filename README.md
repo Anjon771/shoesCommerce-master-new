@@ -1,16 +1,20 @@
-# shoes_app
+# Fifty Pairs
 
-A new Flutter project.
+A shoe shop with one customer and a hundred feet. It works on phones and computers.
 
-## Getting Started
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-This project is a starting point for a Flutter application.
+## Run it
 
-A few resources to get you started if this is your first Flutter project:
+Open `index.html` in a browser. There is nothing to install.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Change it
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
+
+This is a demo. Orders are not sent anywhere.
+
+## Source
+
+Based on shoesCommerce, a Flutter app. The page, styles and scripts were rewritten; the pictures were drawn for this version. The original source is kept in `flutter-app/`.
